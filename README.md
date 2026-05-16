@@ -1,51 +1,43 @@
 # BookLeaf Author Support Portal
 
-## Features
+AI-powered full-stack author support portal built using React, Node.js, Express, MongoDB, and JWT authentication.
 
-- User Login Authentication
-- JWT Protected Routes
-- Books Dashboard
-- Ticket Management System
-- AI Ticket Categorization
-- AI Generated Admin Responses
+---
 
-## Tech Stack
+# Features
 
-Frontend:
+* User Login Authentication
+* JWT Protected Routes
+* Books Dashboard
+* Ticket Management System
+* AI Ticket Categorization
+* AI Generated Admin Responses
+* MongoDB Integration
 
-- React
-- Axios
-- React Router
+---
 
-Backend:
+# Tech Stack
 
-- Node.js
-- Express.js
-- MongoDB
-- JWT Authentication
+## Frontend
 
-## Setup Instructions
+* React
+* Axios
+* React Router
 
-### Backend
+## Backend
 
-cd server
+* Node.js
+* Express.js
+* MongoDB
+* JWT Authentication
 
-npm install
+## AI
 
-npm run dev
+* OpenAI API Integration
 
-### Frontend
+---
 
-cd client
-
-npm install
-
-npm run dev
-
-
-# Setup Instructions
-
-## Prerequisites
+# Prerequisites
 
 Make sure the following are installed on your system:
 
@@ -168,35 +160,13 @@ Password: admin123
 
 ---
 
-# Features
+# Screenshots
 
-* JWT Authentication
-* Author Dashboard
-* Books Management
-* Ticket Management
-* AI Ticket Categorization
-* AI Generated Admin Responses
-* Protected Routes
-* MongoDB Integration
+Project screenshots are available inside the `Screenshots` folder.
 
 ---
 
-# Tech Stack
+# GitHub Repository
 
-Frontend:
-
-* React
-* Axios
-* React Router
-
-Backend:
-
-* Node.js
-* Express.js
-* MongoDB
-* JWT Authentication
-
-AI:
-
-* OpenAI API Integration
+https://github.com/vishalsinghrajput05/bookleaf-portal
 
